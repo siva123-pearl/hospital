@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+
+        <a href="../index.html" class="logo">
+            ✚ Medi<span>Care</span>
+        </a>
+
+        <h3>MAIN MENU</h3>
+
+        <nav class="admin-menu">
+            <a href="dashboard.html" class="active">▦ Dashboard</a>
+            <a href="#appointments">▣ Appointments</a>
+            <a href="#patients">♙ Patients</a>
+            <a href="#doctors">⚕ Doctors</a>
+            <a href="#departments">✚ Departments</a>
+            <a href="../billing.html">₹ Billing</a>
+            <a href="#reports">▤ Reports</a>
+        </nav>
+
+        <h3>ACCOUNT</h3>
+
+        <nav class="admin-menu">
+            <a href="../index.html">← Back to Website</a>
+            <a href="../login.html">Logout</a>
+        </nav>
+
+    </aside>
+
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Hospital management overview</p>
+            </div>
+
+            <div class="admin-profile">
+                Administrator
+            </div>
+        </header>
+
+        <!-- SUMMARY CARDS -->
+
+        
+<!-- SUMMARY CARDS -->
+<section class="admin-stats">
+
+    <article class="admin-stat">
+        <span>Total Patients</span>
+        <h2 id="totalPatients">Loading...</h2>
+        <small>Registered patients</small>
+    </article>
+
+    <article class="admin-stat">
+        <span>Total Doctors</span>
+        <h2 id="totalDoctors">Loading...</h2>
+        <small>Registered doctors</small>
+    </article>
+
+    <article class="admin-stat">
+        <span>Appointments</span>
+        <h2 id="totalAppointments">Loading...</h2>
+        <small>All appointment records</small>
+    </article>
+
+    <article class="admin-stat">
+        <span>Pending Requests</span>
+        <h2 id="pendingAppointments">Loading...</h2>
+        <small>Awaiting confirmation</small>
+    </article>
+
+</section>
+
+
+        <!-- APPOINTMENTS -->
+
+        <section class="admin-panel" id="appointments">
+
+            <h2>Recent Appointments</h2>
+
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Appointment ID</th>
+                        <th>Patient</th>
+                        <th>Doctor</th>
+                        <th>Department</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="adminAppointments">
+    <tr>
+        <td colspan="6">Loading appointments...</td>
+    </tr>
+</tbody>
+            </table>
+
+        </section>
+
+        <!-- PATIENTS -->
+
+        <section class="admin-panel" id="patients">
+
+            <h2>Patient Management</h2>
+
+            <p>
+                Patient registration, unique Patient IDs, profile updates
+                and patient records will appear here after backend integration.
+            </p>
+
+        </section>
+
+        <!-- DOCTORS -->
+
+       
+<!-- DOCTORS -->
+<section class="admin-panel" id="doctors">
+
+    <h2>Doctor Management</h2>
+
+    <p>Register new doctors and assign them to hospital departments.</p>
+
+    <form id="doctorForm" class="doctor-form">
+
+        <div class="form-group">
+            <label for="doctorName">Doctor Name</label>
+            <input
+                type="text"
+                id="doctorName"
+                placeholder="Enter doctor name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="doctorEmail">Email Address</label>
+            <input
+                type="email"
+                id="doctorEmail"
+                placeholder="Enter doctor email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="doctorPassword">Login Password</label>
+            <input
+                type="password"
+                id="doctorPassword"
+                placeholder="Minimum 8 characters"
+                minlength="8"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="doctorSpecialization">Specialization</label>
+            <input
+                type="text"
+                id="doctorSpecialization"
+                placeholder="Example: Cardiologist"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="doctorDepartment">Department</label>
+            <select id="doctorDepartment" required>
+                <option value="">Loading departments...</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="doctorFee">Consultation Fee (₹)</label>
+            <input
+                type="number"
+                id="doctorFee"
+                min="0"
+                step="0.01"
+                placeholder="Enter consultation fee"
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Register Doctor
+        </button>
+
+        <p id="doctorMessage" role="status" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+
+        
+<!-- DEPARTMENTS -->
+
+<section class="admin-panel" id="departments">
+
+    <h2>Department Management</h2>
+
+    <p>
+        Create and manage hospital departments and assign
+        doctors to departments.
+    </p>
+
+    <form id="departmentForm" class="doctor-form">
+
+        <div class="form-group">
+            <label for="departmentName">Department Name</label>
+            <input
+                type="text"
+                id="departmentName"
+                placeholder="Example: Cardiology"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="departmentDescription">Description</label>
+            <input
+                type="text"
+                id="departmentDescription"
+                placeholder="Enter department description"
+            >
+        </div>
+
+        <button type="submit">Add Department</button>
+
+        <p id="departmentMessage"></p>
+
+    </form>
+
+</section>
+
+
+        
+        
+<!-- BILLING -->
+
+<section class="admin-panel" id="billing">
+
+    <h2>Billing Management</h2>
+
+    <p>
+        Manage patient bills, invoices and payment information.
+    </p>
+
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Bills</h3>
+            <p id="totalBills">--</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Paid Bills</h3>
+            <p id="paidBills">--</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Payments</h3>
+            <p id="pendingBills">--</p>
+        </div>
+
+    </div>
+
+    <div class="table-container">
+        <h3>Recent Patient Bills</h3>
+
+        <p id="billingMessage">
+            Billing records will appear here after API integration.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- REPORTS -->
+
+<section class="admin-panel" id="reports">
+
+    <h2>Hospital Reports</h2>
+
+    <p>
+        View hospital appointments, patient activity and revenue reports.
+    </p>
+
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Appointments</h3>
+            <p id="reportAppointments">--</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Patients</h3>
+            <p id="reportPatients">--</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Doctors</h3>
+            <p id="reportDoctors">--</p>
+        </div>
+
+    </div>
+
+    <div class="table-container">
+        <h3>Hospital Activity</h3>
+
+        <p id="reportMessage">
+            Reports will appear here after API integration.
+        </p>
+    </div>
+
+</section>
+
+
+        <p class="notice">
+            Demonstration dashboard only. The figures and appointment
+            entries are sample data, not real hospital records.
+        </p>
+
+    </main>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/dashboard.js"></script>
+<script src="../js/admin.js"></script>
+<script src="../js/admin.js"></script>
+
+
+</body>
+</html>

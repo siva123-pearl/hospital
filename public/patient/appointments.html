@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Appointments | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="section container">
+
+    <a href="dashboard.html" class="text-link">← Back to Dashboard</a>
+
+    <div class="section-title">
+        <span>PATIENT PORTAL</span>
+        <h2>My Appointments</h2>
+        <p>View your appointment history and booking status.</p>
+    </div>
+
+    <div class="admin-panel">
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Appointment ID</th>
+                    <th>Doctor</th>
+                    <th>Department</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Not available</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td><span class="status pending">Awaiting data</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <a href="../appointment.html" class="btn">Request New Appointment</a>
+
+    <p class="notice">
+        Appointment information will appear here after connection
+        to the authenticated appointment API.
+    </p>
+
+</main>
+
+     <script src="js/main.js"></script>
+<script src="js/appointment.js"></script>
+
+    <script src="js/main.js"></script>
+<script src="js/appointment.js"></script>
+</body>
+</html>

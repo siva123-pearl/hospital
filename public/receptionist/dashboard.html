@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptionist Dashboard | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">MediCare</a>
+        <a href="../login.html" class="btn">Logout</a>
+    </div>
+</header>
+
+<main class="section container">
+
+    <div class="admin-topbar">
+        <div>
+            <span class="tagline">RECEPTIONIST PORTAL</span>
+            <h1>Receptionist Dashboard</h1>
+            <p>Patient registration and appointment desk.</p>
+        </div>
+        <div class="admin-profile">Receptionist Account</div>
+    </div>
+
+    <div class="admin-stats">
+
+        <div class="admin-stat">
+            <span>Today's Bookings</span>
+            <h2 id="receptionistToday">--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>New Patients</span>
+            <h2 id="receptionistNewPatients">--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Waiting Patients</span>
+            <h2 id="receptionistWaiting">--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Pending Payments</span>
+            <h2 id="receptionistPendingPayments">--</h2>
+        </div>
+
+    </div>
+
+    <section class="admin-panel">
+        <h2>Reception Desk Services</h2>
+
+        <div class="card-grid">
+
+            <a href="../register.html" class="service-card">
+                <div class="service-icon">+</div>
+                <h3>Patient Registration</h3>
+                <p>Open the patient registration form.</p>
+            </a>
+
+            <a href="../appointment.html" class="service-card">
+                <div class="service-icon">□</div>
+                <h3>New Appointment</h3>
+                <p>Open the appointment request form.</p>
+            </a>
+
+            <a href="../billing.html" class="service-card">
+                <div class="service-icon">₹</div>
+                <h3>Billing Desk</h3>
+                <p>Create patient bills and record payments.</p>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="admin-panel">
+        <h2>Today's Appointment Queue</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Appointment ID</th>
+                    <th>Patient ID</th>
+                    <th>Patient</th>
+                    <th>Doctor</th>
+                    <th>Appointment Details</th>
+                </tr>
+            </thead>
+
+            <tbody id="receptionistAppointments">
+                <tr>
+                    <td colspan="5">Loading appointments...</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

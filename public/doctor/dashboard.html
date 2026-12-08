@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">✚ Medi<span>Care</span></a>
+        <a href="../login.html" class="btn">Logout</a>
+    </div>
+</header>
+
+<main class="section container">
+
+    <!-- <h2 id="doctorToday">--</h2>
+<h2 id="doctorUpcoming">--</h2>
+<h2 id="doctorPatients">--</h2>
+<h2 id="doctorCompleted">--</h2> -->
+
+    <div class="admin-topbar">
+        <div>
+            <span class="tagline">DOCTOR PORTAL</span>
+            <h1>Doctor Dashboard</h1>
+            <p>Manage your hospital schedule and appointments.</p>
+        </div>
+
+        <div class="admin-profile">Doctor Account</div>
+    </div>
+
+    <div class="admin-stats">
+
+        <div class="admin-stat">
+    <span>Today's Appointments</span>
+    <h2 id="doctorToday">--</h2>
+</div>
+
+        <div class="admin-stat">
+    <span>Upcoming Appointments</span>
+    <h2 id="doctorUpcoming">--</h2>
+</div>
+
+        <div class="admin-stat">
+    <span>Assigned Patients</span>
+    <h2 id="doctorPatients">--</h2>
+</div>
+
+        <div class="admin-stat">
+    <span>Completed Visits</span>
+    <h2 id="doctorCompleted">--</h2>
+</div>
+    </div>
+
+    <section class="admin-panel">
+        <h2>Appointment Schedule</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Appointment ID</th>
+                    <th>Patient ID</th>
+                    <th>Patient</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            
+            <tbody id="doctorAppointments">
+    <tr>
+        <td colspan="5">Loading appointments...</td>
+    </tr>
+</tbody>
+        </table>
+    </section>
+
+    <div class="card-grid">
+        <div class="service-card">
+            <h3>Assigned Patients</h3>
+            <p>View only patients assigned to your account.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Consultation Notes</h3>
+            <p>Record consultation information through an authorized system.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Prescriptions</h3>
+            <p>Create and review authorized prescriptions.</p>
+        </div>
+    </div>
+
+    <p class="notice">
+        Doctor portal demonstration. Real patient records must only
+        be accessible to the authenticated doctor when authorized.
+    </p>
+
+</main>
+<script src="../js/main.js"></script>
+<script src="../js/dashboard.js"></script>
+
+</body>
+</html>

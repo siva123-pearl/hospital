@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare | Billing Management</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .billing-wrap {
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+        .billing-panel {
+            background: #fff;
+            padding: 25px;
+            border-radius: 14px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.07);
+        }
+        .billing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 18px;
+        }
+        .billing-panel input,
+        .billing-panel select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .bill-item {
+            display: grid;
+            grid-template-columns: 2fr 1fr auto;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .bill-item button {
+            padding: 10px;
+            border: 0;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+        .bill-total {
+            text-align: right;
+            line-height: 2;
+            font-size: 17px;
+        }
+        .bill-total strong {
+            font-size: 23px;
+        }
+        .billing-message {
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        @media(max-width:600px) {
+            .bill-item { grid-template-columns: 1fr; }
+        }
+        @media print {
+            body * { visibility: hidden; }
+            #receipt, #receipt * { visibility: visible; }
+            #receipt {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+            }
+            .no-print { display: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header no-print">
+    <div class="container navbar">
+        <a href="index.html" class="logo">Medi<span>Care</span></a>
+        <a href="login.html" class="btn">Logout</a>
+    </div>
+</header>
+
+<main class="section container billing-wrap">
+
+    <div class="section-heading">
+        <span class="tagline">HOSPITAL MANAGEMENT</span>
+        <h1>Billing Management</h1>
+        <p>Create patient bills and record payments.</p>
+    </div>
+
+    <section class="billing-panel no-print">
+        <h2>Patient Information</h2>
+
+        <div class="billing-grid">
+            <div>
+                <label for="patientSelect">Select Patient</label>
+                <select id="patientSelect" required>
+                    <option value="">Loading patients...</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="appointmentId">Appointment ID (optional)</label>
+                <input id="appointmentId" placeholder="Appointment MongoDB ID">
+            </div>
+        </div>
+    </section>
+
+    <section class="billing-panel no-print">
+        <h2>Bill Items</h2>
+
+        <div id="billItems">
+            <div class="bill-item">
+                <input class="item-description"
+                       placeholder="Description (e.g. Consultation)"
+                       required>
+                <input class="item-amount"
+                       type="number" min="0" step="0.01"
+                       placeholder="Amount (₹)" required>
+                <button type="button" onclick="removeItem(this)">Remove</button>
+            </div>
+        </div>
+
+        <button type="button" class="btn" id="addItemButton">
+            + Add Item
+        </button>
+    </section>
+
+    <section class="billing-panel no-print">
+        <h2>Payment Details</h2>
+
+        <div class="billing-grid">
+            <div>
+                <label for="discount">Discount (₹)</label>
+                <input id="discount" type="number" min="0" value="0">
+            </div>
+
+            <div>
+                <label for="tax">Tax (₹)</label>
+                <input id="tax" type="number" min="0" value="0">
+            </div>
+
+            <div>
+                <label for="paymentMethod">Payment Method</label>
+                <select id="paymentMethod">
+                    <option value="">Not paid yet</option>
+                    <option value="cash">Cash</option>
+                    <option value="card">Card</option>
+                    <option value="upi">UPI</option>
+                    <option value="bank_transfer">Bank Transfer</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="bill-total">
+            <div>Subtotal: ₹<span id="subtotal">0.00</span></div>
+            <div>Discount: ₹<span id="discountDisplay">0.00</span></div>
+            <div>Tax: ₹<span id="taxDisplay">0.00</span></div>
+            <strong>Total: ₹<span id="total">0.00</span></strong>
+        </div>
+
+        <button type="button" class="btn" id="createBillButton">
+            Create Bill
+        </button>
+
+        <p id="billingMessage" class="billing-message"></p>
+    </section>
+
+    <section class="billing-panel" id="receipt">
+        <h2>MediCare Hospital</h2>
+        <p>Patient Bill Receipt</p>
+        <div id="receiptContent">
+            <p>No bill created yet.</p>
+        </div>
+        <button type="button" class="btn no-print"
+                onclick="window.print()">
+            Print Receipt
+        </button>
+    </section>
+
+</main>
+
+<script src="js/main.js"></script>
+<script src="js/billing.js"></script>
+</body>
+</html>

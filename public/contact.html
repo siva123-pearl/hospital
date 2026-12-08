@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MediCare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">✚ Medi<span>Care</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="departments.html">Departments</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointment.html">Appointment</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+        <a href="login.html" class="btn">Patient Login</a>
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <span>GET IN TOUCH</span>
+        <h1>Contact MediCare</h1>
+        <p>We welcome your questions and enquiries.</p>
+    </div>
+</section>
+
+<section class="section container">
+
+    <div class="card-grid">
+
+        <div class="service-card">
+            <div class="service-icon">☎</div>
+            <h3>Phone</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">✉</div>
+            <h3>Email</h3>
+            <p>care@medicare.example</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⌖</div>
+            <h3>Hospital Address</h3>
+            <p>Update with your hospital address.</p>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <div class="form-container">
+        <div class="section-title">
+            <span>CONTACT FORM</span>
+            <h2>Send an Enquiry</h2>
+        </div>
+
+        <form id="contactForm">
+
+            <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Enquiry</button>
+
+            <p id="contactResponse" class="form-message" aria-live="polite"></p>
+
+        </form>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div><h2>✚ MediCare</h2><p>Patient-focused hospital services.</p></div>
+        <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="doctors.html">Doctors</a></div>
+        <div><h3>Contact</h3><p>+91 98765 43210</p></div>
+    </div>
+    <p class="copyright">© <span id="year"></span> MediCare Hospital.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

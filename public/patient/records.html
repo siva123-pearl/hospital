@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Records | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="section container">
+
+    <a href="dashboard.html" class="text-link">← Back to Dashboard</a>
+
+    <div class="section-title">
+        <span>PATIENT PORTAL</span>
+        <h2>My Medical Records</h2>
+        <p>Your authorized medical documents and visit summaries.</p>
+    </div>
+
+    <div class="admin-panel">
+        <h2>Medical Record History</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Record ID</th>
+                    <th>Record Type</th>
+                    <th>Doctor</th>
+                    <th>Date</th>
+                    <th>Document</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>--</td>
+                    <td>No records loaded</td>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>Unavailable</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="notice">
+        Medical records are private. This page must use authenticated
+        patient access and server-side authorization before showing records.
+    </p>
+
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

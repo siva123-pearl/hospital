@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">✚ Medi<span>Care</span></a>
+        <a href="../login.html" class="btn">Logout</a>
+    </div>
+</header>
+
+<main class="section container">
+
+    <div class="admin-topbar">
+        <div>
+            <span class="tagline">PATIENT PORTAL</span>
+            <h1>Welcome, Patient</h1>
+            <p>Your healthcare information overview.</p>
+        </div>
+        <div class="admin-profile">Patient ID: Not assigned</div>
+    </div>
+
+    <div class="admin-stats">
+
+        <div class="admin-stat">
+            <span>Appointments</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Upcoming Visits</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Medical Records</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Pending Bills</span>
+            <h2>--</h2>
+        </div>
+
+    </div>
+
+    <section class="admin-panel">
+        <h2>Patient Services</h2>
+
+        <div class="card-grid">
+            <a href="appointments.html" class="service-card">
+                <div class="service-icon">▣</div>
+                <h3>My Appointments</h3>
+                <p>View appointment history and status.</p>
+            </a>
+
+            <a href="records.html" class="service-card">
+                <div class="service-icon">▤</div>
+                <h3>Medical Records</h3>
+                <p>Access authorized medical records.</p>
+            </a>
+
+            <a href="bills.html" class="service-card">
+                <div class="service-icon">₹</div>
+                <h3>My Bills</h3>
+                <p>View invoices and payment status.</p>
+            </a>
+
+            <a href="../appointment.html" class="service-card">
+                <div class="service-icon">＋</div>
+                <h3>Book Appointment</h3>
+                <p>Send a new appointment request.</p>
+            </a>
+        </div>
+    </section>
+
+    <p class="notice">
+        Patient dashboard demonstration. Real patient information
+        must be loaded through authenticated backend APIs.
+    </p>
+
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

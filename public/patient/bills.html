@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bills | MediCare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="section container">
+
+    <a href="dashboard.html" class="text-link">← Back to Dashboard</a>
+
+    <div class="section-title">
+        <span>PATIENT PORTAL</span>
+        <h2>My Bills and Payments</h2>
+        <p>Review your hospital invoices and payment status.</p>
+    </div>
+
+    <div class="admin-stats">
+        <div class="admin-stat">
+            <span>Total Bills</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Paid</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Pending</span>
+            <h2>--</h2>
+        </div>
+
+        <div class="admin-stat">
+            <span>Outstanding Amount</span>
+            <h2>--</h2>
+        </div>
+    </div>
+
+    <div class="admin-panel">
+        <h2>Invoice History</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Bill ID</th>
+                    <th>Bill Date</th>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Payment Status</th>
+                    <th>Invoice</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>--</td>
+                    <td>--</td>
+                    <td>No bills loaded</td>
+                    <td>--</td>
+                    <td><span class="status pending">Awaiting data</span></td>
+                    <td>Unavailable</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="notice">
+        Billing information and downloadable invoices will be connected
+        to the secure billing API.
+    </p>
+
+</main>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
